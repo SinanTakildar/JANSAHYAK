@@ -1,0 +1,14 @@
+# Ignore environment variables file
+.env
+
+# Ignore virtual environment folder
+venv/
+
+# Ignore pycache folders
+__pycache__/
+
+# React libraries (HUGE folder, do not upload)
+node_modules/
+
+# Local database (prevents conflicts)
+db.sqlite3
