@@ -1,4 +1,5 @@
 # JanSahayak: A Crowdsourced Civic Issue Reporting System
+[Click here for the Installation Guide](INSTALLATION.md)
 
 ## 📝 Objectives
 * To design a dynamic and responsive web application for citizens to report civic issues.
