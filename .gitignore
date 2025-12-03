@@ -1,5 +1,4 @@
 # Ignore environment variables file
-.env
 
 # Ignore virtual environment folder
 venv/
@@ -12,3 +11,4 @@ node_modules/
 
 # Local database (prevents conflicts)
 db.sqlite3
+config.bat
